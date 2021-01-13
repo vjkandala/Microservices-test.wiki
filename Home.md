@@ -9,3 +9,5 @@
 * Junit 5 or Jupiter API 
 * * Java 8 support and It has different style of testing,architecure and annotation difference
 * * It has three Jars - Junit Platform + Jupiter + Vintage
+* * Life Cycle of Junit -
+* * * @BeforeAll,@AfterAll,@BeforeEach,@AfterEach
