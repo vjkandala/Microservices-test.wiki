@@ -1,7 +1,10 @@
 * Different tools: 
-1. Junit
-2. Mockito
-3. Jacoco
-4. Sonarqube
-5. Mutation Testing
-6. Integration testing
+1. Junit - Unit Testing - where individual unit or component is tested.
+2. Mockito - Used in the unit tested when unit is tested and has dependency on third Party calls
+3. Jacoco - Code Coverage - Degree of how much we have tested
+4. Sonarqube - Code Quality and coding standards
+5. Mutation Testing - 
+6. Integration testing - 
+
+* Junit 5 or Jupiter API 
+* * Java 8 support and It has different style of testing,architecure and annotation difference
