@@ -11,3 +11,4 @@
 * * It has three Jars - Junit Platform + Jupiter + Vintage
 * * Life Cycle of Junit -
 * * * @BeforeAll,@AfterAll,@BeforeEach,@AfterEach
+* * @Test,@AssertEquals,@AssertThrows,@AssertTimeOut
