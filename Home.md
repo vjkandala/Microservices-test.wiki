@@ -14,3 +14,6 @@
 * * @Test,@AssertEquals,@AssertThrows,@AssertTimeOut,@AssertAll() -> multiple test cases,@Nested - combine two cases,@Repeated(10) -> Number of times test will be executed
 * * @TestMethodOrder(MethodOrderer.OrderAnnotation.class) on class, @Order(1) on @test method
 * Mockito - Mocking framework for java and substitues for real objects
+* * @InjectMocks - same like new A()
+* * Mockito.mock(B.class) -> another dependency in the class A
+* * Mockito.when(testing.test("abc")).thenReturn("Some value")  
