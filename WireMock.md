@@ -5,3 +5,9 @@ WireMock:
 * * doesn't exist or
 * * Isn't complete 
 * * costly to access
+* Features 
+* * Stubbing - Mocking the data
+* * Verification - Verify
+* * Record Playback of Interactions - 
+* * Injection of faults and delays
+* * Simulation of Stateful behaviour
